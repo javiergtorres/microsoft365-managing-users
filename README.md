@@ -37,5 +37,5 @@ Think of it as an all-in-one productivity package for your computer, tablet, or 
 </p>
 
 <p>
-
+So the scenario is I just got to work as a Tier 1 Help Desk employee. One of the common environments to be working in at this level is Microsoft365. To go there I can just type this in to the browser search bar "https://admin.cloud.microsoft". That would bring you to a Microsoft login portal. You would type in your username and password to login. For security purposes, I won't show my info. Once logged in, you get brought to the "Microsoft 365 Admin Center" homepage as you can see in the screenshot. 
 </p>

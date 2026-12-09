@@ -1,3 +1,4 @@
+<img width="1909" height="996" alt="first-logging-in-to-microsoft365" src="https://github.com/user-attachments/assets/850228ee-4642-460a-8d21-8f01283dc77d" />
 # microsoft365-IT-tier1-fundamentals
 <p align="center">
 <img width="540" height="260" alt="Microsoft-Office-365-Logo-2020-present-2075931475" src="https://github.com/user-attachments/assets/8e95c579-16a3-4238-9044-ad1668c0b7b4" />
@@ -32,7 +33,7 @@ Think of it as an all-in-one productivity package for your computer, tablet, or 
 <h2>Configuration Steps</h2>
 
 <p>
-
+<img width="1909" height="996" alt="first-logging-in-to-microsoft365" src="https://github.com/user-attachments/assets/ae64c043-a22a-4635-adfd-95bbc1e24092" />
 
 </p>
 

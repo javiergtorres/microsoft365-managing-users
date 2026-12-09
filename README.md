@@ -4,7 +4,7 @@
 </p>
 
 
-In this tutorial I will be showcasing managing active users, groups, and roles/permissions  .<br />
+In this tutorial I will be showcasing managing active users, groups, and roles/permissions  .
 
 
 

@@ -13,6 +13,10 @@ In this tutorial I will be showcasing managing active users, groups, and roles/p
 <h2>Environments and Technologies Used</h2>
 
 - Microsoft 365 Admin Center
+  
+ Microsoft 365 is a collection of programs and online services from Microsoft that helps you create documents, manage email, communicate, store files, and work with others.
+
+Think of it as an all-in-one productivity package for your computer, tablet, or phone.
 
 
 <h2>Operating Systems Used </h2>

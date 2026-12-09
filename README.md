@@ -29,7 +29,7 @@ Think of it as an all-in-one productivity package for your computer, tablet, or 
 - Manage Groups
 - Manage Roles and Permissions
 
-<h2>Simulating a day on the job as a Tier 1 Help Desk working in Microsoft365</h2>
+<h2>Logging in to Microsoft365</h2>
 
 <p>
 <img width="1909" height="996" alt="first-logging-in-to-microsoft365" src="https://github.com/user-attachments/assets/ae64c043-a22a-4635-adfd-95bbc1e24092" />

@@ -114,3 +114,20 @@ After this, I'll click "Next".
   Everything looks good, so I'll click "Finish Adding".
 </p>
 
+<p>
+  <img width="1920" height="1000" alt="creating-user-johndoe-added-to-active-users" src="https://github.com/user-attachments/assets/4a5b78b6-0ba3-489c-9a77-6093fc751166" />
+
+</p>
+
+<p>
+  This is the final screen that pops up in creating a new user account. It's basically just confirming that you've successfully created a new user. Make sure you remember the username and password to give to the new employee! From here you can close this screen. The new user John Doe should show up in the Active Users list.
+</p>
+
+<p>
+  <img width="1920" height="1000" alt="johndoe-created" src="https://github.com/user-attachments/assets/31cd357e-c5f3-4d82-8fd4-b60b6412725c" />
+
+</p>
+
+<p>
+  You can see John Doe is now listed in the Active Users list!
+</p>

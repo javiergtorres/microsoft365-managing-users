@@ -5,7 +5,7 @@
 </p>
 
 
-In this tutorial I will be showcasing managing active users, groups, and roles/permissions  .
+In this tutorial I will be showcasing managing active users: primarily setting up a new user account for a new employee and resetting their password in the case they forget their password.
 
 
 

@@ -140,3 +140,12 @@ After this, I'll click "Next".
 <p>
   Here you can see I've specifically clicked on John Doe and you can see a pop up where you can, again, do some configuring for that user such as resetting the password if they forgot their password and can't sign. Again though, in this scenario the company has cloud infrastructure. If this was a hybrid environment, you would reset passwords or configure settings in Active Directory then sync up.  
 </p>
+
+<p>
+  <img width="1920" height="998" alt="johndoe-forgot-password-" src="https://github.com/user-attachments/assets/6925ba5e-13dd-4e84-bbe9-946e4ef9467a" />
+
+</p>
+
+<p>
+  Here for example, let's say John Doe forgot his password. All I have to do is click "Reset Password". From there a pop-up screen shows up. I'll manually create another password and provide that password to John Doe again in a secure fashion. I'll make sure I check the box that says "Change password at next login". Next time John Doe logs in he'll have to create a new password.
+</p>

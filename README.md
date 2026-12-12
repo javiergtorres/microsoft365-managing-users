@@ -1,4 +1,4 @@
-# microsoft365-managing-users-groups-roles-and-permissions
+# microsoft365-managing-users
 <p align="center">
 <img width="540" height="260" alt="Microsoft-Office-365-Logo-2020-present-2075931475" src="https://github.com/user-attachments/assets/8e95c579-16a3-4238-9044-ad1668c0b7b4" />
 

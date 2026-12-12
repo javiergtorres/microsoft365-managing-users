@@ -48,7 +48,7 @@ So the scenario is I just got to work as a Tier 1 Help Desk employee. One of the
 </p>
 
 <p>
-  So, it's worth mentioning, in order to understand the Microsoft 365 admin center, we need to talk about on-premises infrastructure and cloud infrastructure. In this scenario, let's say the company I'm working at has their infrastructure in the cloud. In that case, adding a user can be done directly in Microsoft365. Let's say, however, that the company has on-premises infrastructure though. In that scenario, you could also head over to Microsoft Active Directory and add a user there. From there, that user that was added in Active Directory would sync up to Microsoft365 and appear there as well.
+  So, it's worth mentioning, in order to understand the Microsoft 365 admin center, we need to talk about on-premises infrastructure and cloud infrastructure. In this scenario, let's say the company I'm working at has their infrastructure in the cloud. In that case, adding a user can be done directly in Microsoft365. Let's say, however, that the company has on-premises infrastructure though. In that scenario, you could also head over to Microsoft Active Directory and add a user there. It's quite common for businesses to have hybrid environments where you could configure user settings in an on-premises environment like Active Directory then whatever was configured would sync up to Microsoft365. 
 
   In this case though, the scenario is that the company has cloud infrastructure which is why I'm doing a home-lab in Microsoft365 in this example.
 
@@ -130,4 +130,13 @@ After this, I'll click "Next".
 
 <p>
   You can see John Doe is now listed in the Active Users list!
+</p>
+
+<p>
+  <img width="1920" height="999" alt="johndoe-config-menu" src="https://github.com/user-attachments/assets/8dcb312f-9e4d-4306-98f2-fd91f12e5da8" />
+
+</p>
+
+<p>
+  Here you can see I've specifically clicked on John Doe and you can see a pop up where you can, again, do some configuring for that user such as resetting the password if they forgot their password and can't sign. Again though, in this scenario the company has cloud infrastructure. If this was a hybrid environment, you would reset passwords or configure settings in Active Directory then sync up.  
 </p>

@@ -26,8 +26,7 @@ Think of it as an all-in-one productivity package for your computer, tablet, or 
 <h2>Microsoft 365 Objectives</h2>
 
 - Manage Active Users
-- Manage Groups
-- Manage Roles and Permissions
+
 
 <h2>Logging in to Microsoft365</h2>
 

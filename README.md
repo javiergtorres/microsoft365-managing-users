@@ -150,6 +150,3 @@ After this, I'll click "Next".
   Here for example, let's say John Doe forgot his password. All I have to do is click "Reset Password". From there a pop-up screen shows up. I'll manually create another password and provide that password to John Doe again in a secure fashion. I'll make sure I check the box that says "Change password at next login". Next time John Doe logs in he'll have to create a new password.
 </p>
 
-<h2>
-Managing Groups
-</h2>

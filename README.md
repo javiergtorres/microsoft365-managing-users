@@ -52,5 +52,65 @@ So the scenario is I just got to work as a Tier 1 Help Desk employee. One of the
 
   In this case though, the scenario is that the company has cloud infrastructure which is why I'm doing a home-lab in Microsoft365 in this example.
 
-  Okay, so to create a user in Microsoft365; once you're in the homescreen there's a menu at the left side of the screen. You click Users and that will open a little drop down menu. From there you click Active Users. 
+  Okay, so to create a user in Microsoft365; once you're in the home-screen there's a menu at the left side of the screen. You click Users and that will open a little drop down menu. From there you click Active Users. 
+
+  That will bring up the Active Users screen. Once on this screen you can execute a few actions, some of which include: adding a user, adding multiple users at once, deleting a user, and resetting passwords for users to name a few. I'll be adding a user. Let's say in this example I'm creating a new user account for a new employee that has been hired.
 </p>
+
+<p>
+  <img width="1918" height="1001" alt="creating-user-in-microsoft365-pt1" src="https://github.com/user-attachments/assets/f5227e62-f616-4db3-9b76-98a87ab5749d" />
+
+</p>
+
+<p>
+  Here at the top of the screen I've clicked "Add a User". This is the first screen that pops up. So here I'm filling out basic info like first name, last name, and the username to login. I've unchecked the box that says "Automatically create a password" and I'm manually creating a password, which would be given to the new hire in a secure fashion. I've also made sure the box that says "Require this user to change password at next login" is checked. You want the new employee to create their own password when they next login. 
+
+  Then I'll click "Next".
+</p>
+
+<p>
+  <img width="1920" height="996" alt="creating-user-in-microsoft365-pt2" src="https://github.com/user-attachments/assets/4959127b-10c9-4f99-b01e-43ee455a8465" />
+
+</p>
+
+<p>
+  This is the licenses page. This is worth mentioning:
+
+  In Microsoft 365, a license is a subscription or entitlement that gives a user permission to access and use specific Microsoft services and applications.
+
+Think of a license as a key that unlocks Microsoft 365 features for a user. A license may give a user access to Microsoft Teams, Excel, Powerpoint, etc. 
+
+In this example, I have no licenses so will not assign any licenses, but in a real business environment you would ideally assign licenses to users.
+
+After this, I'll click "Next".
+</p>
+
+<p>
+  <img width="1920" height="997" alt="creating-user-in-microsoft365-pt3" src="https://github.com/user-attachments/assets/b291d1fb-d60b-41c2-ba4b-ec0ef52c147d" />
+
+</p>
+
+<p>
+  <img width="1920" height="998" alt="creating-user-in-microsoft365-pt4" src="https://github.com/user-attachments/assets/6f8d359e-3f4c-41fa-86fb-d404621a43fb" />
+
+</p>
+
+<p>
+  In these two screenshots I'm on the next screen. You can add some more information to this user like their job title, department they work in, their address, phone number etc.
+
+  You can also configure the user to have more of an admin role or keep as a normal user. I'll keep them as a normal user and I won't be making any changes on this screen. 
+
+  Now I'll click "Next".
+</p>
+
+<p>
+  <img width="1920" height="997" alt="creating-user-m365-last-screen" src="https://github.com/user-attachments/assets/c520054c-3633-4b27-8b85-d01c38ed89f4" />
+
+</p>
+
+<p>
+  Here I'm on the Review and Finish screen, you can review all the info of the user and make any changes if needed.
+
+  Everything looks good, so I'll click "Finish Adding".
+</p>
+
